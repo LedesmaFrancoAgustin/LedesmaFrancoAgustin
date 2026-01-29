@@ -4,6 +4,8 @@
 
 Soy desarrollador y docente con experiencia en la enseñanza de TIC en niveles primario, secundario y educación para adultos. Me apasiona crear soluciones digitales útiles y compartir el conocimiento a través de la educación.
 
+Me interesa seguir creciendo profesionalmente en el área tecnológica, especialmente en roles vinculados al desarrollo de software y aplicaciones web, donde pueda aplicar mis conocimientos en JavaScript, Node.js y tecnologías backend. Me motiva crear soluciones prácticas, eficientes y escalables que aporten valor real.
+
 ---
 
 ## 🚀 Sobre mí
@@ -23,18 +25,45 @@ Soy desarrollador y docente con experiencia en la enseñanza de TIC en niveles p
 ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
+## 🧰 Tecnologías y herramientas
+
+### 🌐 Frontend
+- ⚛️ React  
+- 🧩 HTML5  
+- 🎨 CSS3  
+- 📐 Bootstrap  
+
+### ⚙️ Backend
+- 🟢 Node.js  
+- 🚀 Express  
+
+### 🗄️ Bases de datos
+- 🍃 MongoDB  
+
+### 🛠️ Herramientas
+- 🔧 Git & GitHub  
+- 📬 Nodemailer  
+- 🤖 Selenium  
+- 📊 Google Sheets / Excel  
+
+### 📚 Otras habilidades
+- 🧑‍🏫 Enseñanza de informática y TIC  
+- 📖 Diseño de proyectos educativos  
+- 🔍 Automatización de tareas  
+
+
 ---
 
 ## 📂 Proyectos destacados
+- 🏫 **Gestor Académico** – Sistema para la administración académica: alumnos, cursos, asistencias y organización institucional.
+- 🖨️ **Ledesma3D** – Proyecto orientado al diseño y gestión de modelos 3D para impresión, combinando creatividad y tecnología.
 - 🔐 **Pass-SoySocio** – Plataforma con MongoDB, Express y Node.js  
 - 🧩 **coderBack** – Proyecto backend con gestión de usuarios  
 - 📊 Proyectos educativos y de automatización  
 
-*(Después podemos poner links reales a tus repos)*
-
 ---
 
 ## 📫 Contacto
-- 💼 LinkedIn: [tu-linkedin]
-- 🌐 Portafolio: [tu-portfolio]
-- 📧 Email: tu-email
+- 💼 LinkedIn: https://www.linkedin.com/in/francoledesmaagustin/ 
+- 🌐 Portafolio: https://portafolio-eta-nine-75.vercel.app/
+- 📧 Email: ledesma-agustin@hotmail.com
